@@ -1,10 +1,10 @@
 package main
 
-import "github.com/01-edu/z01"
+import ru "github.com/Styans/rune"
 
 func main() {
 	for r := rune('0'); r <= rune('9'); r++ {
-		z01.PrintRune(r)
+		ru.PrintRune(r)
 	}
-	z01.PrintRune('\n')
+	ru.PrintRune('\n')
 }

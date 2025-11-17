@@ -2,4 +2,4 @@ module folder1
 
 go 1.25.4
 
-require github.com/01-edu/z01 v0.2.0
+require github.com/Styans/rune v0.0.0-20251106124606-e401639db1a6
